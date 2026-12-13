@@ -1,0 +1,5 @@
+/bin/classes/
+/bin/*.jar
+*.class
+.idea/
+.vscode/
